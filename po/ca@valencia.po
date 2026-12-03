@@ -1,31 +1,32 @@
 # Catalan translation of gnome-user-share.
 # Copyright (C) 2005, 2006 The gnome-user-share's copyright holder
 # This file is distributed under the same license as the
-#    gnome-user-share package.
+# gnome-user-share package.
 #
 # Gil Forcada <gilforcada@guifi.net>, 2005, 2006, 2008, 2009, 2010, 2013, 2014.
 # Josep Sànchez <papapep@gmx.com>, 2013.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-user-share\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
-"user-share&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2017-08-29 23:06+0000\n"
-"PO-Revision-Date: 2017-07-08 12:08+0100\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-user-share/"
+"issues\n"
+"POT-Creation-Date: 2026-04-30 19:52+0000\n"
+"PO-Revision-Date: 2026-12-03 13:13+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Minairó 1.17.0\n"
 
-#: ../data/org.gnome.desktop.file-sharing.gschema.xml.in.in.h:1
+#: data/org.gnome.desktop.file-sharing.gschema.xml:5
 msgid "When to require passwords"
 msgstr "Quan s'ha de demanar contrasenya"
 
-#: ../data/org.gnome.desktop.file-sharing.gschema.xml.in.in.h:2
+#: data/org.gnome.desktop.file-sharing.gschema.xml:6
 msgid ""
 "When to ask for passwords. Possible values are \"never\", \"on_write\", and "
 "\"always\"."
@@ -33,123 +34,32 @@ msgstr ""
 "Quan s'ha de demanar contrasenya. Els possibles valors són «never» (mai), "
 "«on_write» (en escriure), i «always» (sempre)."
 
-#: ../data/gnome-user-share-webdav.desktop.in.in.h:1
-msgid "Personal File Sharing"
-msgstr "Compartició de fitxers personals"
+#: data/gnome-user-share-webdav.desktop.in.in:2
+msgid "File Sharing"
+msgstr "Compartició de fitxers"
 
-#: ../data/gnome-user-share-webdav.desktop.in.in.h:2
-msgid "Launch Personal File Sharing if enabled"
-msgstr "Executa la compartició de fitxers personals si està habilitat"
+#: data/gnome-user-share-webdav.desktop.in.in:3
+msgid "Launch File Sharing if enabled"
+msgstr "Executa la compartició de fitxers si està habilitat"
 
-#: ../data/gnome-user-share-webdav.desktop.in.in.h:3
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/gnome-user-share-webdav.desktop.in.in:5
 msgid "share;files;http;network;copy;send;"
 msgstr "comparteix;fitxers;http;xarxa;copia;envia;"
 
-#. translators: This is the label for the "Sharing" panel in the Settings
-#: ../src/nautilus-share-bar.c:101
-msgid "Sharing"
-msgstr "Compartició"
-
-#: ../src/nautilus-share-bar.c:115
-msgid "Sharing Settings"
-msgstr "Preferències de compartició"
-
-#: ../src/share-extension.c:118
-msgid ""
-"Turn on Personal File Sharing to share the contents of this folder over the "
-"network."
-msgstr ""
-"Activa la compartició de fitxers personals per compartir el contingut "
-"d'esta carpeta a la xarxa."
-
-#. Translators: The %s will get filled in with the user name
+#. Translators: The {} will get filled in with the user name
 #. of the user, to form a genitive. If this is difficult to
 #. translate correctly so that it will work correctly in your
 #. language, you may use something equivalent to
-#. "Public files of %s", or leave out the %s altogether.
-#. In the latter case, please put "%.0s" somewhere in the string,
-#. which will match the user name string passed by the C code,
-#. but not put the user name in the final string. This is to
-#. avoid the warning that msgfmt might otherwise generate.
-#: ../src/http.c:125
-#, c-format
-msgid "%s's public files"
-msgstr "Fitxers públics de %s"
+#. "Public files of {}", or leave out the {} altogether.
+#: src/http.rs:54
+#, rust-format
+msgid "{}'s public files"
+msgstr "Fitxers públics de {}"
 
 #. Translators: This is similar to the string before, only it
 #. has the hostname in it too.
-#: ../src/http.c:129
-#, c-format
-msgid "%s's public files on %s"
-msgstr "Fitxers públics de %s a %s"
-
-#~ msgid "Whether Bluetooth clients can send files using ObexPush."
-#~ msgstr "Si els clients del Bluetooth poden enviar fitxers amb ObexPush."
-
-#~ msgid ""
-#~ "If this is true, Bluetooth devices can send files to the user's Downloads "
-#~ "directory when logged in."
-#~ msgstr ""
-#~ "Si és cert, els dispositius Bluetooth poden enviar fitxers a la carpeta "
-#~ "de baixades de l'usuari quan aquest usuari hagi entrat."
-
-#~ msgid "When to accept files sent over Bluetooth"
-#~ msgstr "Quan s'han d'acceptar fitxers enviats a través del Bluetooth"
-
-#~ msgid ""
-#~ "When to accept files sent over Bluetooth. Possible values are \"always\", "
-#~ "\"bonded\" and \"ask\"."
-#~ msgstr ""
-#~ "Quan s'hagin d'acceptar fitxers a través del Bluetooth. Els possibles "
-#~ "valors són «always» (sempre), «bonded» (vinculat) i «ask» (pregunta)."
-
-#~ msgid "Whether to notify about newly received files."
-#~ msgstr "Si s'ha de notificar sobre els fitxers rebuts nous."
-
-#~ msgid "Launch Bluetooth ObexPush sharing if enabled"
-#~ msgstr ""
-#~ "Executa la compartició mitjançant el Bluetooth ObexPush si està habilitada"
-
-#~ msgid "Preferences"
-#~ msgstr "Preferències"
-
-#~ msgid "May be used to share or receive files"
-#~ msgstr "Es pot utilitzar per compartir o rebre fitxers"
-
-#~ msgid "May be shared over the network or Bluetooth"
-#~ msgstr ""
-#~ "Podeu compartir els fitxers d'aquesta carpeta a través de la xarxa i del "
-#~ "Bluetooth"
-
-#~ msgid "May be shared over the network"
-#~ msgstr "Es pot compartir per la xarxa"
-
-#~ msgid "May be used to receive files over Bluetooth"
-#~ msgstr "Es pot utilitzar per rebre fitxers a través del Bluetooth"
-
-#~ msgid "You received \"%s\" via Bluetooth"
-#~ msgstr "Heu rebut «%s» a través del Bluetooth"
-
-#~ msgid "You received a file"
-#~ msgstr "Heu rebut un fitxer"
-
-#~ msgid "Open File"
-#~ msgstr "Obre el fitxer"
-
-#~ msgid "Reveal File"
-#~ msgstr "Revela el fitxer"
-
-#~ msgid "File reception complete"
-#~ msgstr "S'ha completat la recepció del fitxer"
-
-#~ msgid "You have been sent a file \"%s\" via Bluetooth"
-#~ msgstr "Heu rebut el fitxer «%s» a través del Bluetooth"
-
-#~ msgid "You have been sent a file"
-#~ msgstr "Heu rebut un fitxer"
-
-#~ msgid "Receive"
-#~ msgstr "Rebre"
-
-#~ msgid "Cancel"
-#~ msgstr "Cancel·la"
+#: src/http.rs:58
+#, rust-format
+msgid "{0}'s public files on {1}"
+msgstr "Fitxers públics de {0} a {1}"
