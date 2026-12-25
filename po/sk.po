@@ -8,8 +8,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-user-share\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-user-share/issues\n"
-"POT-Creation-Date: 2025-10-30 00:03+0000\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-user-share/"
+"issues\n"
+"POT-Creation-Date: 2026-04-30 19:52+0000\n"
 "PO-Revision-Date: 2026-04-16 09:42+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
@@ -24,16 +25,19 @@ msgid "When to require passwords"
 msgstr "Kedy vyžadovať heslá"
 
 #: data/org.gnome.desktop.file-sharing.gschema.xml:6
-msgid "When to ask for passwords. Possible values are \"never\", \"on_write\", and \"always\"."
-msgstr "Kedy pýtať heslá. Možné hodnoty sú „never“ (nikdy), „on_write“ (pri zápise), a „always“ (vždy)."
+msgid ""
+"When to ask for passwords. Possible values are \"never\", \"on_write\", and "
+"\"always\"."
+msgstr ""
+"Kedy vyžadovať heslá. Možné hodnoty sú „never“ (nikdy), „on_write“ (pri zápise) a „always“ (vždy)."
 
 #: data/gnome-user-share-webdav.desktop.in.in:2
 msgid "File Sharing"
-msgstr "Sprístupnenie súborov"
+msgstr "Zdieľanie súborov"
 
 #: data/gnome-user-share-webdav.desktop.in.in:3
 msgid "Launch File Sharing if enabled"
-msgstr "Ak je povolené, spustí sprístupnenie súborov"
+msgstr "Ak je povolené, spustí zdieľanie súborov"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/gnome-user-share-webdav.desktop.in.in:5
@@ -57,10 +61,8 @@ msgstr "Verejné súbory používateľa {}"
 msgid "{0}'s public files on {1}"
 msgstr "Verejné súbory používateľa {0} na {1}"
 
-#. Translators: Don't translate the name in quotes!
-#: src/http.rs:194
-msgid "Please log in as the user “guest”"
-msgstr "Prosím, prihláste sa ako používateľ „guest“"
+#~ msgid "Please log in as the user “guest”"
+#~ msgstr "Prosím, prihláste sa ako používateľ „guest“"
 
 #~ msgid "Sharing"
 #~ msgstr "Sprístupnenie"
@@ -68,8 +70,12 @@ msgstr "Prosím, prihláste sa ako používateľ „guest“"
 #~ msgid "Sharing Settings"
 #~ msgstr "Nastavenia sprístupnenia"
 
-#~ msgid "Turn on File Sharing to share the contents of this folder over the network."
-#~ msgstr "Zapnutím sprístupnenia súborov sprístupníte obsah tohto priečinku cez sieť."
+#~ msgid ""
+#~ "Turn on File Sharing to share the contents of this folder over the "
+#~ "network."
+#~ msgstr ""
+#~ "Zapnutím sprístupnenia súborov sprístupníte obsah tohto priečinku cez "
+#~ "sieť."
 
 #~ msgid "Personal File Sharing"
 #~ msgstr "Sprístupnenie osobných súborov"
@@ -85,25 +91,30 @@ msgstr "Prosím, prihláste sa ako používateľ „guest“"
 #~ msgid "Whether Bluetooth clients can send files using ObexPush."
 #~ msgstr "Či bluetooth klienti môžu posielať súbory použitím ObexPush."
 
-#~ msgid "If this is true, Bluetooth devices can send files to the user's Downloads directory when logged in."
+#~ msgid ""
+#~ "If this is true, Bluetooth devices can send files to the user's Downloads "
+#~ "directory when logged in."
 #~ msgstr ""
-#~ "Ak je toto true, zariadenia bluetooth môžu posielať súbory do používateľovho adresára Stiahnuté, keď je "
-#~ "prihlásený."
+#~ "Ak je toto true, zariadenia bluetooth môžu posielať súbory do "
+#~ "používateľovho adresára Stiahnuté, keď je prihlásený."
 
 #~ msgid "When to accept files sent over Bluetooth"
 #~ msgstr "Kedy akceptovať súbory poslané cez bluetooth"
 
-#~ msgid "When to accept files sent over Bluetooth. Possible values are \"always\", \"bonded\" and \"ask\"."
+#~ msgid ""
+#~ "When to accept files sent over Bluetooth. Possible values are \"always\", "
+#~ "\"bonded\" and \"ask\"."
 #~ msgstr ""
-#~ "Kedy akceptovať súbory poslané cez bluetooth. Možné hodnoty sú „always“ (vždy), „bonded“ (po previazaní) "
-#~ "a „ask“ (opýtať sa)."
+#~ "Kedy akceptovať súbory poslané cez bluetooth. Možné hodnoty sú „always“ "
+#~ "(vždy), „bonded“ (po previazaní) a „ask“ (opýtať sa)."
 
 #~ msgid "Whether to notify about newly received files."
 #~ msgstr "Či informovať o prijatí nových súborov."
 
 #~| msgid "Launch Personal File Sharing if enabled"
 #~ msgid "Launch Bluetooth ObexPush sharing if enabled"
-#~ msgstr "Ak je povolené, spustí sprístupnenie prostredníctvom Bluetooth ObexPush"
+#~ msgstr ""
+#~ "Ak je povolené, spustí sprístupnenie prostredníctvom Bluetooth ObexPush"
 
 # priecinok alebo subor asi
 #~ msgid "May be used to share or receive files"
